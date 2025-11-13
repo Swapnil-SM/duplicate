@@ -1,0 +1,4 @@
+streamlit
+google-generativeai
+google
+protobuf==4.25.3
